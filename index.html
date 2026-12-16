@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sound Web Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Main screen -->
+    <main id="mainScreen" class="hidden">
+        <h1>Welcome!</h1>
+        <p>Your webpage is now active.</p>
+    </main>
+
+    <!-- Initial screen -->
+    <section id="startScreen">
+        <h2>Welcome</h2>
+        <p>Press the button to continue.</p>
+        <button id="startBtn">Start</button>
+    </section>
+
+    <!-- Black screen -->
+    <section id="blackScreen" class="hidden">
+        <h1>Please wait...</h1>
+        <p id="timer">10</p>
+    </section>
+
+    <!-- Popup -->
+    <div id="popupOverlay" class="hidden">
+        <div class="popup">
+            <h2>Notification</h2>
+            <p>This is your notification message.</p>
+            <button id="closeBtn">Close</button>
+        </div>
+    </div>
+
+    <!-- Local browser audio -->
+    <audio id="sound" src="audio/sound.mp3" loop></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
